@@ -1,6 +1,6 @@
 module github.com/containeroo/cert-manager-webhook-bluecat
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/cert-manager/cert-manager v1.22.0
